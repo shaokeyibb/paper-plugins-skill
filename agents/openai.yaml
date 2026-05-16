@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Plugins"
+  short_description: "Build modern Paper plugins"
+  default_prompt: "Use $paper-plugins-skill to build or review a modern Paper plugin."
